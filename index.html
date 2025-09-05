@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ResolveWise | Full-Stack Simulation</title>
-    <!-- Tailwind CSS for a high-end look and feel -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,17 +18,11 @@
 </head>
 <body class="text-gray-800">
 
-    <!-- Notification Bar for Success/Error Messages -->
     <div id="notification-bar" class="fixed top-5 right-5 z-50 p-4 rounded-lg shadow-xl text-white"></div>
     
-    <!-- App Container - The Root of our "React" App -->
     <div id="app-root">
-        <!-- The JS will render different "views" inside this root element -->
-    </div>
+        </div>
 
-    <!-- ===================================================================== -->
-    <!-- JAVASCRIPT: THE ENTIRE MERN STACK SIMULATION -->
-    <!-- ===================================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
 
@@ -196,7 +189,7 @@
                                         <span>Back</span>
                                     </button>` 
                                     : 
-                                    <div class="flex items-center space-x-2 text-blue-600"><svg class="h-8 w-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><span class="font-bold text-xl">ResolveWise</span></div>
+                                    `<div class="flex items-center space-x-2 text-blue-600"><svg class="h-8 w-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg><span class="font-bold text-xl">ResolveWise</span></div>`
                                 }
                                 <div class="relative">
                                     <button id="user-menu-button" class="flex items-center space-x-2 text-sm text-gray-700 hover:text-blue-600">
@@ -335,7 +328,7 @@
                 // --- UI Helpers ---
                 showNotification(message, type = 'success') {
                     this.notificationBar.textContent = message;
-                    this.notificationBar.className = fixed top-5 right-5 z-50 p-4 rounded-lg shadow-xl text-white ${type === 'success' ? 'bg-green-500' : 'bg-red-500'};
+                    this.notificationBar.className = `fixed top-5 right-5 z-50 p-4 rounded-lg shadow-xl text-white ${type === 'success' ? 'bg-green-500' : 'bg-red-500'}`;
                     this.notificationBar.style.display = 'block';
                     setTimeout(() => { this.notificationBar.style.display = 'none'; }, 3000);
                 },
